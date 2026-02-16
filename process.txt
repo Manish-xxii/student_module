@@ -3,3 +3,13 @@ Student Record Processing System
 1. Accept student details.
 2. Store student records.
 3. Generate basic report.
+Algorithm Steps:
+4. Validate input fields.
+5. Check duplicate entries.
+6. Store in database.
+
+Data Validation:
+- Name should not be empty.
+- Roll number must be unique.
+- Marks should be between 0 and 100.
+
