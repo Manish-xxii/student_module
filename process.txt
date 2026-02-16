@@ -1,0 +1,5 @@
+Student Record Processing System
+--------------------------------
+1. Accept student details.
+2. Store student records.
+3. Generate basic report.
